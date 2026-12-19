@@ -25,7 +25,7 @@ Public output is built entirely from the curated derived data in `src/data/wrapp
 - `docs/work-twin-method.md` records pairing safeguards and required human review.
 - `docs/storyboard.md` records the approved experience flow.
 
-The GitHub Pages workflow deploys `dist` from `main`. Vite’s base path is configured for `/identity-wrapped-2026/`.
+GitHub Pages serves the production build from the `gh-pages` branch. Vite’s base path is configured for `/identity-wrapped-2026/`.
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
